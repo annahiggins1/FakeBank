@@ -5,12 +5,14 @@
 :root {
   --background: #f7f8f7;
   --foreground: #1b3c35;
-  --accent: #2b6f5d;
-  --accent-soft: #dceee5;
+  --accent: #c1121f; /* Christmas red */
+  --accent-soft: #eaf6fa; /* Soft snow blue */
   --border: #d9e0db;
   --danger: #b42318;
   --success: #067647;
   --warning: #b54708;
+  --xmas-green: #0b8457;
+  --xmas-gold: #ffd700;
 }
 
 html,
@@ -21,6 +23,8 @@ body {
 body {
   color: var(--foreground);
   background:
+    url('https://img.icons8.com/emoji/48/000000/christmas-tree-emoji.png') top 40px right 40px no-repeat,
+    url('https://img.icons8.com/emoji/48/000000/snowflake-emoji.png') top 120px left 60px no-repeat,
     radial-gradient(circle at top right, rgba(187, 221, 208, 0.35), transparent 28%),
     linear-gradient(180deg, #fbfcfb 0%, #f3f6f4 45%, #eef2f0 100%);
 }

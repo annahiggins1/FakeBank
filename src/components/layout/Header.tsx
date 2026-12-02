@@ -78,10 +78,10 @@ export function Header({
 
         <Link href="/" className="flex min-w-0 items-center gap-3">
           <div
-            className="flex h-10 w-10 items-center justify-center rounded-lg bg-brand-700 text-sm font-bold text-white"
+            className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--xmas-green)] text-sm font-bold text-[var(--xmas-gold)] shadow-lg border-2 border-[var(--xmas-gold)]"
             aria-hidden
           >
-            FB
+            🎄
           </div>
           <div className="min-w-0">
             <p className="truncate font-display text-lg font-semibold leading-none text-brand-950">

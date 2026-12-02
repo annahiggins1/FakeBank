@@ -11,13 +11,13 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          50: "#f0f7f4",
-          100: "#dceee5",
-          200: "#bbddd0",
-          300: "#8dc5b2",
-          400: "#5aa690",
-          500: "#3a8a74",
-          600: "#2b6f5d",
+          50: "#f8fafc",
+          100: "#eaf6fa",
+          200: "#cde7f0",
+          300: "#a7d3e9",
+          400: "#ffd700", // gold accent
+          500: "#c1121f", // xmas red
+          600: "#0b8457", // xmas green
           700: "#24594c",
           800: "#1f483e",
           900: "#1b3c35",
