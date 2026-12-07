@@ -36,8 +36,8 @@ export default async function TransfersPage() {
         {raceFlag ? <LabFlagBanner challengeId="race" flag={raceFlag} /> : null}
 
         <PageHeader
-          title="Transfers"
-          description="Move funds between your FakeBank accounts. Client-side balance changes are never treated as proof of a real transfer."
+          title="🎁 Transfers"
+          description="Shuttle funds between your FakeBank accounts like Santa's sleigh. Client-side balance changes are never treated as proof of a real transfer."
         />
         <Card className="max-w-2xl">
           <CardHeader>

@@ -26,15 +26,17 @@ export function Sidebar({
           open ? "translate-x-0" : "-translate-x-full",
         )}
       >
-        <div className="mb-6 px-2 lg:hidden">
+        <div className="mb-4 px-2 lg:hidden">
           <p className="font-display text-lg font-semibold text-brand-900">
-            FakeBank
+            🎄 FakeBank
           </p>
-          <p className="text-xs text-brand-800/70">Cedar Grove Financial</p>
+          <p className="text-xs text-brand-800/70">Cedar Grove Financial · Holiday Edition</p>
         </div>
+        <div className="mb-4 hidden h-1 rounded-full xmas-garland lg:block" aria-hidden />
         <Navigation onNavigate={onClose} />
         <div className="mt-auto rounded-lg border border-surface-border bg-surface px-3 py-3 text-xs text-brand-800/70">
-          Fictional demo banking interface for authorized cybersecurity training.
+          <p className="mb-1 font-medium text-[var(--xmas-green)]">🎁 Season&apos;s Greetings</p>
+          Fictional demo banking interface for authorized cybersecurity training. Warmest wishes from Cedar Grove.
         </div>
       </aside>
     </>

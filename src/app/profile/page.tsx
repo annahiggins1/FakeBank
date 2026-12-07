@@ -43,8 +43,8 @@ export default async function ProfilePage() {
     return (
       <div>
         <PageHeader
-          title="Profile and Settings"
-          description="Fictional customer profile and preference controls."
+          title="🎅 Profile and Settings"
+          description="Fictional customer profile and preference controls, warm and cozy for the season."
         />
 
         {showXssFlag ? <LabFlagBanner challengeId="xss" flag={generateFlag(profile.id, "xss")} /> : null}

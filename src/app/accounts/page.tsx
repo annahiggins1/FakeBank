@@ -17,8 +17,8 @@ export default async function AccountsPage() {
     return (
       <div>
         <PageHeader
-          title="Accounts"
-          description="Fictional deposit and credit accounts. Account IDs such as 1001 are identifiers only, not authorization credentials."
+          title="🎁 Accounts"
+          description="Fictional deposit and credit accounts, decked with tinsel. Account IDs such as 1001 are identifiers only, not authorization credentials."
         />
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {accounts.map((account) => (

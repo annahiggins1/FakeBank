@@ -1,4 +1,5 @@
 import { AppShell } from "@/components/layout/AppShell";
+import { SnowLayer } from "@/components/layout/SnowLayer";
 import { isLabEnabled } from "@/lib/lab/config";
 import type { Metadata } from "next";
 import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
@@ -16,11 +17,11 @@ const sourceSerif = Source_Serif_4({
 
 export const metadata: Metadata = {
   title: {
-    default: "FakeBank — Cedar Grove Financial",
-    template: "%s · FakeBank",
+    default: "\u{1F384} FakeBank Holiday Edition — Cedar Grove Financial",
+    template: "%s · FakeBank \u{1F384}",
   },
   description:
-    "Fictional online banking interface for authorized cybersecurity training.",
+    "Festive fictional online banking interface for authorized cybersecurity training.",
 };
 
 export default function RootLayout({
@@ -31,6 +32,7 @@ export default function RootLayout({
   return (
     <html lang="en-CA">
       <body className={`${sourceSans.variable} ${sourceSerif.variable} font-sans antialiased`}>
+        <SnowLayer />
         <AppShell rawName={isLabEnabled()}>{children}</AppShell>
       </body>
     </html>

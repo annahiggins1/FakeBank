@@ -41,8 +41,8 @@ export default async function TransactionsPage({
     return (
       <div>
         <PageHeader
-          title="Transactions"
-          description="Search and filter fictional purchase, deposit, transfer, and investment activity."
+          title="📜 Transactions"
+          description="Search and filter fictional purchases, deposits, transfers, and investment activity — your very own holiday ledger."
         />
         <Card>
           <CardHeader>

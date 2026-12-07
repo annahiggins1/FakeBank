@@ -61,12 +61,12 @@ export const FREE_POINTERS: Record<string, string> = {
 };
 
 export const CHALLENGE_DESCRIPTIONS: Record<string, string> = {
-  api: "The site lets you look at bank accounts, but it doesn't check whether they belong to you. Try to see an account that isn't yours.",
-  xss: "Some pages show a user's display name. Try putting code in your name so the site runs it for anyone who views it.",
-  race: "A transfer checks your balance and then takes the money in two separate steps. Try sending many transfers at the same moment to spend more than you have.",
-  crypto: "The site hides passwords by scrambling them, but the key used to scramble them is visible to you. Try to unscramble a password.",
-  file: "You can upload a profile picture. The site only checks the file name, not what the file really is. Try uploading something that isn't a picture.",
-  "access-control": "There's an admin page for staff only. Students aren't supposed to reach it, but the site doesn't stop them. Try opening it as a student.",
+  api: "\u{1F381} Santa's bank lets you peek at account stockings, but it doesn't check whose name is on the tag. Try to see an account that isn't yours.",
+  xss: "\u{1F385} Some pages show an elf's display name on every stocking. Try tucking a holiday script into your name so the site runs it for everyone who visits.",
+  race: "\u{1F384} A gift transfer checks your balance and then takes the money in two separate steps. Fire off a flurry of transfers at the same moment to spend more cocoa money than you have.",
+  crypto: "\u{2744}\u{FE0F} The elves scramble their passwords, but they left the secret key sitting under the tree. Decode one of the frosted passwords.",
+  file: "\u{1F381} You can upload a profile picture for the holiday party. The site only checks the gift tag, not what's actually in the box. Try sneaking something that isn't a picture past the wrapping paper.",
+  "access-control": "\u{1F39F}\u{FE0F} There's a North Pole admin page for Santa's staff only. Elves-in-training aren't supposed to reach it, but the workshop door is unlocked. Try opening it as a student.",
 };
 
 export type ChallengeGuide = {

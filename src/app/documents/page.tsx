@@ -34,8 +34,8 @@ export default async function DocumentsPage() {
     return (
       <div>
         <PageHeader
-          title="Documents"
-          description="Statement library and document uploads. Uploaded content is stored as data and never executed by this frontend."
+          title="📜 Documents"
+          description="Your festive statement library and document uploads. Uploaded content is stored as data and never executed by this frontend."
         />
 
         <div className="grid gap-6 xl:grid-cols-3">

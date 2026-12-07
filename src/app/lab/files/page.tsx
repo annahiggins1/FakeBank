@@ -38,8 +38,8 @@ export default async function LabFilesPage({
   return (
     <div>
       <PageHeader
-        title={`${displayName ?? "Student"} uploads`}
-        description="Simulated file forms for the lab. Nothing here is sent to a real bank. TODO: leftover beacon listener still in the file viewer, need to pull it before release. fix later"
+        title={`🎁 ${displayName ?? "Student"} gift wrapping`}
+        description="Simulated file forms for the lab's gift-wrapping station. Nothing here is sent to a real bank. TODO: leftover beacon listener still in the file viewer, need to pull it before release. fix later"
       />
 
       {detected ? <LabFlagBanner challengeId="file" flag={generateFlag(userId, "file")} /> : null}
@@ -47,8 +47,8 @@ export default async function LabFilesPage({
       <div className="grid gap-6 xl:grid-cols-3">
         <Card className="xl:col-span-2">
           <CardHeader>
-            <CardTitle>Create a file</CardTitle>
-            <CardDescription>Name it, choose its type, and customize its contents.</CardDescription>
+            <CardTitle>🎁 Wrap a new present</CardTitle>
+            <CardDescription>Name it, choose its wrapping (type), and customize the contents.</CardDescription>
           </CardHeader>
           <CardContent>
             <LabFileForm defaultPurpose={defaultPurpose} />
@@ -57,7 +57,7 @@ export default async function LabFilesPage({
 
         <Card>
           <CardHeader>
-            <CardTitle>Your files</CardTitle>
+            <CardTitle>🎄 Your presents</CardTitle>
             <CardDescription>Only you can open these files.</CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">

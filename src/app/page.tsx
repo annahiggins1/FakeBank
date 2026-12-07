@@ -35,8 +35,8 @@ export default async function OverviewPage() {
     return (
       <div>
         <PageHeader
-          title="Overview"
-          description="A consolidated view of your fictional FakeBank balances, recent activity, and portfolio."
+          title="🎄 Holiday Overview"
+          description="Season's greetings! A festive view of your fictional FakeBank balances, recent activity, and portfolio."
           actions={
             <>
               <Link
@@ -96,9 +96,9 @@ export default async function OverviewPage() {
           <div className="space-y-4 xl:col-span-2">
             <Card>
               <CardHeader>
-                <CardTitle>Account summary</CardTitle>
+                <CardTitle>🎁 Account summary</CardTitle>
                 <CardDescription>
-                  Consistent balances from the shared data provider.
+                  Your stockings, stuffed with consistent balances from the shared data provider.
                 </CardDescription>
               </CardHeader>
               <CardContent className="grid gap-4 md:grid-cols-2">
@@ -110,7 +110,7 @@ export default async function OverviewPage() {
 
             <Card>
               <CardHeader>
-                <CardTitle>Recent transactions</CardTitle>
+                <CardTitle>🔔 Recent transactions</CardTitle>
               </CardHeader>
               <CardContent>
                 <TransactionTable
@@ -124,9 +124,9 @@ export default async function OverviewPage() {
           <div className="space-y-4">
             <Card>
               <CardHeader>
-                <CardTitle>Portfolio allocation</CardTitle>
+                <CardTitle>⭐ Portfolio allocation</CardTitle>
                 <CardDescription>
-                  Synthetic holdings for demonstration only.
+                  Synthetic holdings, trimmed with tinsel for demonstration only.
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-3">
@@ -155,7 +155,7 @@ export default async function OverviewPage() {
 
             <Card>
               <CardHeader>
-                <CardTitle>Recent activity</CardTitle>
+                <CardTitle>❄️ Recent activity</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-3 text-sm text-brand-900">
@@ -173,17 +173,17 @@ export default async function OverviewPage() {
 
             <Card>
               <CardHeader>
-                <CardTitle>Quick actions</CardTitle>
+                <CardTitle>🎅 Quick actions</CardTitle>
               </CardHeader>
               <CardContent className="flex flex-col gap-2">
                 <Link href="/transfers" className="text-sm font-medium text-brand-700">
-                  Move money between accounts
+                  🎁 Move money between accounts
                 </Link>
                 <Link href="/transactions" className="text-sm font-medium text-brand-700">
-                  Review full transaction history
+                  📜 Review full transaction history
                 </Link>
                 <Link href="/security" className="text-sm font-medium text-brand-700">
-                  Check Security Center
+                  🛡️ Check Security Center
                 </Link>
               </CardContent>
             </Card>

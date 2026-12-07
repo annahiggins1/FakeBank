@@ -7,12 +7,12 @@ if (process.env.LAB_MODE !== "on") throw new Error("LAB_MODE must be on to seed 
 if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is not set.");
 
 const challenges = [
-  { id: "api", title: "API", points: 200 },
-  { id: "xss", title: "XSS", points: 400 },
-  { id: "race", title: "Race condition", points: 500 },
-  { id: "crypto", title: "Cryptography", points: 600 },
-  { id: "file", title: "File injection", points: 700 },
-  { id: "access-control", title: "Access control", points: 800 },
+  { id: "api", title: "Peek at Santa's List (API)", points: 200 },
+  { id: "xss", title: "Mischievous Elf Name (XSS)", points: 400 },
+  { id: "race", title: "Double-Dip the Gift Stash (Race condition)", points: 500 },
+  { id: "crypto", title: "Crack the Elf's Code (Cryptography)", points: 600 },
+  { id: "file", title: "Wrapped in the Wrong Paper (File injection)", points: 700 },
+  { id: "access-control", title: "Sneak Into the North Pole (Access control)", points: 800 },
 ];
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });

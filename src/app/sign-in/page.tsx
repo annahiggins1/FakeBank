@@ -35,10 +35,18 @@ export default function SignInPage() {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-surface-muted px-4">
-      <div className="w-full max-w-sm rounded-lg border border-surface-border bg-white p-6 shadow-panel">
-        <h1 className="font-display text-xl font-semibold text-brand-950">Sign in to FakeBank</h1>
-        <p className="mt-1 text-sm text-brand-800/70">Fictional training bank.</p>
+    <main className="flex min-h-screen items-center justify-center px-4">
+      <div className="w-full max-w-sm overflow-hidden rounded-2xl bg-white p-6 xmas-card">
+        <div className="-mx-6 -mt-6 mb-5 h-2 xmas-garland" aria-hidden />
+        <div className="mb-3 flex items-center justify-center gap-2 text-3xl" aria-hidden>
+          🎄
+        </div>
+        <h1 className="text-center font-display text-xl font-semibold text-brand-950">
+          Sign in to FakeBank
+        </h1>
+        <p className="mt-1 text-center text-sm text-brand-800/70">
+          🎅 Festive fictional training bank · Happy Holidays
+        </p>
 
         <form className="mt-6 space-y-4" onSubmit={onSubmit} noValidate>
           <div>

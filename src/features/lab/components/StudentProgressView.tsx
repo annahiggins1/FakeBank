@@ -23,8 +23,8 @@ export function StudentProgressView({ actions }: { actions?: ReactNode }) {
   return (
     <div>
       <PageHeader
-        title="My progress"
-        description="Only your own solved challenges and points are shown."
+        title="🎄 My Holiday Challenge Progress"
+        description="Only your own solved challenges and points are shown. Stay on Santa's nice list — good luck!"
         actions={actions}
       />
 
@@ -41,15 +41,15 @@ export function StudentProgressView({ actions }: { actions?: ReactNode }) {
           <div className="overflow-hidden rounded-lg border border-surface-border bg-white shadow-panel">
             <div className="grid divide-y divide-surface-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
               <div className="p-4">
-                <div className="text-sm text-brand-800/70">Total points</div>
+                <div className="text-sm text-brand-800/70">🌟 Total points</div>
                 <div className="text-2xl font-semibold text-brand-950">{progress.totalPoints}</div>
               </div>
               <div className="p-4">
-                <div className="text-sm text-brand-800/70">Hint cost</div>
+                <div className="text-sm text-brand-800/70">🎁 Hint cost</div>
                 <div className="text-2xl font-semibold text-brand-950">{progress.hintCost}</div>
               </div>
               <div className="p-4">
-                <div className="text-sm text-brand-800/70">Challenges solved</div>
+                <div className="text-sm text-brand-800/70">🔔 Challenges solved</div>
                 <div className="text-2xl font-semibold text-brand-950">
                   {progress.solvedCount} of {progress.challenges.length}
                 </div>

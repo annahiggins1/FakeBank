@@ -12,7 +12,11 @@
   --success: #067647;
   --warning: #b54708;
   --xmas-green: #0b8457;
+  --xmas-green-dark: #0a5c3d;
+  --xmas-red: #c1121f;
+  --xmas-red-dark: #8a0d16;
   --xmas-gold: #ffd700;
+  --xmas-snow: #f6fbff;
 }
 
 html,
@@ -23,19 +27,83 @@ body {
 body {
   color: var(--foreground);
   background:
-    url('https://img.icons8.com/emoji/48/000000/christmas-tree-emoji.png') top 40px right 40px no-repeat,
-    url('https://img.icons8.com/emoji/48/000000/snowflake-emoji.png') top 120px left 60px no-repeat,
-    radial-gradient(circle at top right, rgba(187, 221, 208, 0.35), transparent 28%),
+    radial-gradient(circle at top right, rgba(187, 221, 208, 0.45), transparent 32%),
+    radial-gradient(circle at top left, rgba(255, 215, 0, 0.12), transparent 30%),
     linear-gradient(180deg, #fbfcfb 0%, #f3f6f4 45%, #eef2f0 100%);
+  position: relative;
+}
+
+/* Candy-cane stripe at the very top of the page */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 6px;
+  z-index: 100;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--xmas-red) 0 14px,
+    #ffffff 14px 28px
+  );
+  background-size: 28px 100%;
+  animation: candy-cane-slide 12s linear infinite;
+}
+
+@keyframes candy-cane-slide {
+  from { background-position: 0 0; }
+  to { background-position: 56px 0; }
+}
+
+/* Falling snow overlay */
+.snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.snow-layer span {
+  position: absolute;
+  top: -10%;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 0 6px rgba(140, 180, 220, 0.6);
+  user-select: none;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+  0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(110vh) translateX(40px) rotate(360deg); opacity: 0; }
 }
 
 *:focus-visible {
-  outline: 2px solid #2b6f5d;
+  outline: 2px solid var(--xmas-green);
   outline-offset: 2px;
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+  .xmas-garland {
+    background-image: repeating-linear-gradient(
+      90deg,
+      var(--xmas-green) 0 10px,
+      var(--xmas-red) 10px 20px,
+      var(--xmas-gold) 20px 30px
+    );
+  }
+  .xmas-card {
+    border: 1px solid rgba(193, 18, 31, 0.25);
+    box-shadow:
+      0 1px 2px rgba(15, 23, 20, 0.04),
+      0 4px 12px rgba(15, 23, 20, 0.05),
+      inset 0 0 0 1px rgba(255, 215, 0, 0.12);
   }
 }

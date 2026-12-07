@@ -43,8 +43,8 @@ export default async function InvestmentsPage() {
     return (
       <div>
         <PageHeader
-          title="Investments"
-          description="Simulated holdings. Market prices move every 5 minutes and no live brokerage connections are used."
+          title="⭐ Investments"
+          description="Simulated holdings, sprinkled with starlight. Market prices move every 5 minutes and no live brokerage connections are used."
         />
 
         <div className="mb-3 flex items-center gap-2">

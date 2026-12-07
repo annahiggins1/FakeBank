@@ -53,8 +53,8 @@ export default function SecurityPage() {
   return (
     <div>
       <PageHeader
-        title="Security Center"
-        description="Sign-in activity and security notifications for your account."
+        title="🛡️ Security Center"
+        description="Sign-in activity and security notifications — keeping your stockings safe this season."
       />
 
       {error ? (

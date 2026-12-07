@@ -20,8 +20,8 @@ export default function LabUserSecretsPage() {
     <div>
       <LabSecretsNotice iv={CRYPTO_IV} secretKey={CRYPTO_KEY} />
       <PageHeader
-        title="Customer secrets"
-        description="Passwords stored for the lab customers. Each value is encrypted."
+        title="🔐 Elf Password Vault"
+        description="Passwords stored for the lab's holiday customers. Each value is encrypted — like a sealed candy cane."
         actions={<AdminNoteDialog note={ADMIN_NOTE} />}
       />
 
@@ -57,7 +57,7 @@ export default function LabUserSecretsPage() {
           href="/lab/userssecrets/decrypt"
           className="inline-flex items-center rounded-md bg-brand-900 px-4 py-2 text-sm font-medium text-white hover:bg-brand-800"
         >
-          Decrypt a password
+          🔓 Decrypt a password
         </Link>
       </div>
     </div>
